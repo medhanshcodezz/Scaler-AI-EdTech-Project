@@ -1,0 +1,7 @@
+streamlit
+numpy
+pandas
+scikit-learn
+# sqlite3 is built-in Python and typically not needed in requirements.txt
+# smtplib, email.mime are built-in
+# python-dotenv # if we used env vars instead of hardcoded creds for comm_manager.py
